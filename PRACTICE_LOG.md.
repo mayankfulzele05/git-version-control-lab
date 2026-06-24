@@ -1,0 +1,76 @@
+# Git Practice Log
+
+## Repository Initialization
+
+Practiced creating and reinitializing Git repositories.
+
+```bash
+git init
+git status
+ls -a
+rm -rf .git
+git init
+Staging Files
+
+Added files to the staging area and verified status.
+
+git add 3.txt
+git status
+
+git add demo.txt
+git status
+Removing Files from Staging
+
+Practiced removing files from the staging area without deleting them locally.
+
+git rm --cached 3.txt
+git rm --cached demo.txt
+git status
+File Deletion and Recovery
+
+Practiced deleting tracked files and restoring them.
+
+rm 3.txt
+git status
+
+git restore 3.txt
+git status
+Creating Commits
+
+Created commits and verified repository state.
+
+git add 3.txt
+git commit -m "added"
+git status
+Branching
+
+Created and switched between branches.
+
+git branch
+
+git checkout -b dev
+
+git branch
+Branch Navigation
+
+Switched between development and main branches.
+
+git checkout master
+git checkout dev
+Merge Practice
+
+Practiced branch merging operations.
+
+git merge dev
+git merge master
+Concepts Learned
+Git Repository Initialization
+Working Directory
+Staging Area
+Tracking Files
+Untracking Files
+Commit Creation
+Branch Creation
+Branch Switching
+Merge Operations
+File Recovery using git restore
